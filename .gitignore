@@ -1,6 +1,7 @@
 *.aux
+*.dvi
 *.log
 *.out
-*.synctex.gz
-*.dvi
 *.pdf
+*.png
+*.synctex.gz
